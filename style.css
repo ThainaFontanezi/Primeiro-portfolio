@@ -1,0 +1,89 @@
+/* Estilização Geral do Corpo */
+body {
+    font-family:'Times New Roman', Times, serif; /* Define a fonte principal para todo o texto da página. */
+    background-color: #e9ecef; /* Define a cor de fundo da página. */
+    line-height: 1.6; /* Aumenta o espaçamento entre as linhas do texto para melhor leitura. */
+    margin: 0; /* Remove a margem externa padrão do corpo da página. */
+    padding: 0; /* Remove o preenchimento interno padrão do corpo da página. */
+}
+
+/* Estilização do Perfil */
+.perfil {
+    
+    padding: 30px 20px; /* Adiciona 30px de espaço interno em cima e embaixo, e 20px nas laterais. */
+    margin: 20px; /* Adiciona 20px de espaço externo ao redor do elemento. */
+    text-align: center; /* Centraliza o texto e os elementos de linha dentro desta seção. */
+    border-radius: 15px; /* Arredonda os cantos da caixa de perfil. */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* posição horizontal, posição vertical, raio do desfoque. */
+    background-image: url(./img/code.jpg);
+    background-size: cover; /*Faz com que a imagem cubra toda a área do elemento, cortando se necessário. */
+    background-position: center; /* Centraliza a imagem de fundo. */
+    min-height: 200px; /* Define uma altura mínima para o cabeçalho para que a imagem seja visível. Ajuste conforme necessário. */
+}
+
+.perfil img {
+    width: 150px; /* Define a largura da imagem. */
+    height: 150px; /* Define a altura da imagem, tornando-a quadrada. */
+    object-fit: cover; /* cover(corta) fill (estica) contain(espaço em branco */
+    border: 3px solid #4A90E2; /* Cria uma borda sólida e azul ao redor da imagem. */
+    border-radius: 50%; /* Transforma a borda da imagem em um círculo perfeito. */
+    margin-bottom: 10px; /* Adiciona um espaçamento na parte de baixo da imagem. */
+}
+
+.perfil h1 {
+    color: #ffffff; /* Define a cor do texto do título. */
+    font-size: 2em; /* Define o tamanho da fonte do título. */
+    margin: 0; /* Remove a margem padrão do título. */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    
+}
+
+.perfil p {
+    color: #ffffff; /* Define a cor do texto do parágrafo. */
+    font-style: italic; /* Aplica estilo itálico ao texto. */
+    margin-top: 5px; /* Adiciona um espaçamento na parte de cima do parágrafo. */
+    font-weight:bold;
+    
+}
+
+/* Estilização das Seções */
+.secao {
+    background-color: #ffffff; /* Define a cor de fundo das seções como branco. */
+    padding: 20px; /* Adiciona 20px de espaço interno em todos os lados. */
+    margin: 20px; /* Adiciona 20px de espaço externo em todos os lados. */
+    border-left: 5px solid #4A90E2; /* Adiciona uma borda sólida e azul apenas no lado esquerdo. */
+    border-radius: 5px; /* Arredonda levemente os cantos da caixa. */
+}
+
+.secao h2 {
+    color: #4A90E2; /* Define a cor do texto do subtítulo. */
+    margin-top: 0; /* Remove a margem superior padrão do subtítulo. */
+}
+
+.secao ul {
+    list-style-type: none; /* Remove os marcadores padrão da lista (como bolinhas). */
+    padding: 0; /* Remove o preenchimento padrão da lista. */
+}
+
+.secao li {
+    background-color: #e2eafc; /* Define a cor de fundo de cada item da lista. */
+    margin-bottom: 5px; /* Adiciona um espaçamento na parte de baixo de cada item. */
+    padding: 8px 12px; /* Adiciona 8px de espaço interno em cima e embaixo, e 12px nas laterais. */
+    border-radius: 5px; /* Arredonda os cantos de cada item da lista. */
+}
+
+.secao h3 {
+    color: #4A90E2; /* Define a cor do texto do subtítulo. */
+    margin-top: 0; /* Remove a margem superior padrão do subtítulo. */
+    
+}
+
+.secao img {
+    width: 150px; /* Define a largura da imagem. */
+    height: 150px; /* Define a altura da imagem, tornando-a quadrada. */
+    object-fit: cover; /* cover(corta) fill (estica) contain(espaço em branco */
+    border: 3px solid #4A90E2; /* Cria uma borda sólida e azul ao redor da imagem. */
+    margin-bottom: 10px; /* Adiciona um espaçamento na parte de baixo da imagem. */
+    border-radius: 12px;
+
+}
